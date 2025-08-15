@@ -1,0 +1,2 @@
+# Trading-assistant-
+Trading assistant 
